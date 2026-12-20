@@ -302,10 +302,6 @@ footer a{color:var(--brown-dk)}
       <p style="color:var(--ink-soft);max-width:460px;margin:0 auto 18px">
         هاتف، وبعض المنتجات في منزلكِ، ووقت للتطبيق. هذا كل ما يطلبه الكتاب منكِ.
       </p>
-      <div class="pricebox" id="priceBox" hidden>
-        <span class="amount" id="priceAmount"></span>
-        <span class="pricenote" id="priceNote"></span>
-      </div>
       <div class="pay"><span>Visa</span><span>Mastercard</span><span>Apple&nbsp;Pay</span><span>Google&nbsp;Pay</span></div>
       <a class="cta" data-buy="final" href="#">اشتري الكتاب</a>
       <p class="cta-note">١٢٠ صفحة · PDF بالعربية</p>
@@ -367,23 +363,9 @@ var finalBtn = document.querySelector('[data-buy]');
 finalBtn.href = buyUrl('final');
 finalBtn.addEventListener('click', function(){ track('LandingCTAClick', {slot:'final'}); });
 
-/* ---- Price ---------------------------------------------------------------
-   This page serves a UAE-only campaign, so it states the UAE price outright.
-   No geo guess: browser time zone is not a country. The figure is read from
-   the seller's own Nzmly settings (2026-12-20), NOT converted from USD, and
-   the final amount is confirmed by Nzmly at checkout for the buyer's market. */
-var PRICE = {txt:"\u0661\u0662\u0669\u066b\u0669\u0669 \u062f\u0631\u0647\u0645", value:129.99, cur:"AED"};
-(function(){
-  var box = document.getElementById('priceBox');
-  if (!box) return;
-  document.getElementById('priceAmount').textContent = PRICE.txt;
-  document.getElementById('priceNote').textContent =
-    '\u062f\u0641\u0639\u0629 \u0648\u0627\u062d\u062f\u0629 \u00b7 '
-  + '\u064a\u064f\u062d\u062f\u0651\u064e\u062f \u0627\u0644\u0633\u0639\u0631 '
-  + '\u0627\u0644\u0646\u0647\u0627\u0626\u064a \u0639\u0646\u062f '
-  + '\u0625\u062a\u0645\u0627\u0645 \u0627\u0644\u0637\u0644\u0628';
-  box.hidden = false;
-})();
+/* ---- No price on this page. The buyer sees the amount on Nzmly at
+   checkout, in their own market's currency.                                */
+var PRICE = {value:null, cur:null};
 
 /* ---- Consent-gated measurement -----------------------------------------
    No tag fires before consent. PIXEL_ID is Khadija's existing dataset
@@ -409,7 +391,7 @@ function loadTags(){
   fbq('init', CFG.PIXEL_ID); fbq('track','PageView');
   // UAE-only campaign: value/currency come from the seller's configured AED price.
   fbq('track','ViewContent', {content_name:'كوني صانعة محتوى', content_type:'product',
-    content_ids:['18325'], value:PRICE.value, currency:PRICE.cur});
+    content_ids:['18325']});
   queued.forEach(function(q){ track(q[0], q[1]); }); queued = [];
 }
 function setConsent(v){
