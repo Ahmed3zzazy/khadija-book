@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>كوني صانعة محتوى | دليل عملي للمبتدئات — خديجة محسن</title>
+<meta name="claude:search" content="Arabic right-to-left landing page for a 120-page ebook that teaches beginners how to make UGC videos with only a phone. Visitors watch a short video, read what the book covers, and tap through to the seller’s own page to buy it. Warm cream and muted brown styling with an elegant feminine feel. Also called a product sales page or book landing page.">
+<meta name="description" content="دليل عملي من 120 صفحة لتعلّم صناعة محتوى UGC من الصفر بالموبايل فقط: سكربتات جاهزة، بناء Portfolio، قوالب رسائل للبراندات، أساسيات التسعير، وخطة أول 30 يوم.">
+<meta property="og:title" content="كوني صانعة محتوى — دليل عملي للمبتدئات">
+<meta property="og:description" content="من أول الفكرة حتى أول عميل. 120 صفحة بالعربية، بالموبايل فقط.">
+<meta property="og:image" content="assets/book-cover.png">
+<meta property="og:type" content="product">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@500;600;700&family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --cream:#FAF5F2; --cream-2:#F3EDE9; --beige:#ECE2DA; --beige-dk:#DFD1C6;
+  --brown:#8B6853; --brown-2:#9A745C; --brown-dk:#6B4F3F; --ink:#4A3730;
+  --ink-soft:#6E5B51; --white:#fff;
+  --r:16px; --r-lg:26px; --maxw:860px;
+  --sh:0 6px 24px rgba(107,79,63,.09);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  font-family:'Tajawal',system-ui,sans-serif; background:var(--cream); color:var(--ink);
+  font-size:17px; line-height:1.85; padding-bottom:84px;
+}
+h1,h2,h3{font-family:'El Messiri',serif;line-height:1.4;color:var(--brown-dk)}
+section{padding:46px 20px}
+.wrap{max-width:var(--maxw);margin:0 auto}
+.eyebrow{display:inline-block;font-size:13px;letter-spacing:.06em;color:var(--brown-2);
+  background:var(--beige);padding:6px 16px;border-radius:999px;margin-bottom:16px;font-weight:500}
+h2{font-size:clamp(23px,5.2vw,31px);margin-bottom:10px}
+.lede{color:var(--ink-soft);margin-bottom:26px;font-size:16px}
+.card{background:var(--white);border:1px solid var(--beige);border-radius:var(--r);
+  padding:22px;box-shadow:var(--sh)}
+.grid{display:grid;gap:16px}
+@media(min-width:720px){.g3{grid-template-columns:repeat(3,1fr)}.g2{grid-template-columns:repeat(2,1fr)}}
+.cta{display:block;width:100%;text-align:center;background:var(--brown);color:var(--white);
+  text-decoration:none;font-weight:700;font-size:18px;padding:17px 22px;border-radius:var(--r);
+  box-shadow:0 6px 18px rgba(139,104,83,.3);transition:transform .15s,background .15s}
+.cta:hover,.cta:focus-visible{background:var(--brown-dk);transform:translateY(-2px)}
+.cta:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.cta-note{text-align:center;font-size:13.5px;color:var(--ink-soft);margin-top:10px}
+
+/* 1+2 HERO */
+.hero{background:linear-gradient(180deg,var(--cream-2),var(--cream));padding-top:34px;text-align:center}
+.hero h1{font-size:clamp(27px,6.6vw,42px);margin-bottom:12px}
+.hero .sub{color:var(--ink-soft);font-size:17px;max-width:620px;margin:0 auto 22px}
+.vid{max-width:760px;margin:0 auto 22px;border-radius:var(--r-lg);overflow:hidden;
+  box-shadow:0 12px 36px rgba(107,79,63,.2);background:#000;aspect-ratio:16/9}
+.vid video{display:block;width:100%;height:100%;object-fit:contain;background:#000}
+.badges{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:18px 0 6px}
+.badge{background:var(--white);border:1px solid var(--beige-dk);border-radius:999px;
+  padding:7px 15px;font-size:13.5px;color:var(--brown-dk);font-weight:500}
+
+/* 3 cover */
+.cover{display:flex;justify-content:center}
+.cover img{width:min(300px,72vw);border-radius:12px;box-shadow:0 14px 40px rgba(107,79,63,.26)}
+
+ul.ticks{list-style:none}
+ul.ticks li{position:relative;padding-right:30px;margin-bottom:11px}
+ul.ticks li::before{content:"✓";position:absolute;right:0;top:0;color:var(--brown-2);font-weight:700}
+.alt{background:var(--cream-2)}
+.num{display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;
+  border-radius:50%;background:var(--beige);color:var(--brown-dk);font-weight:700;margin-bottom:10px;
+  font-family:'El Messiri',serif}
+details{background:var(--white);border:1px solid var(--beige);border-radius:var(--r);
+  padding:15px 18px;margin-bottom:11px}
+details summary{cursor:pointer;font-weight:700;color:var(--brown-dk);list-style:none}
+details summary::-webkit-details-marker{display:none}
+details summary::after{content:"+";float:left;color:var(--brown-2);font-size:21px;line-height:1}
+details[open] summary::after{content:"–"}
+details p{margin-top:11px;color:var(--ink-soft);font-size:15.5px}
+.price-box{text-align:center;background:var(--white);border:2px solid var(--beige-dk);
+  border-radius:var(--r-lg);padding:30px 22px;box-shadow:var(--sh)}
+.price{font-family:'El Messiri',serif;font-size:50px;color:var(--brown-dk);line-height:1}
+.price small{font-size:18px;color:var(--ink-soft)}
+.pay{display:flex;gap:9px;justify-content:center;flex-wrap:wrap;margin:16px 0;font-size:13px;color:var(--ink-soft)}
+.pay span{border:1px solid var(--beige-dk);border-radius:8px;padding:5px 11px;background:var(--cream)}
+.note{background:var(--beige);border-right:4px solid var(--brown-2);padding:15px 18px;
+  border-radius:10px;font-size:15.5px;color:var(--brown-dk)}
+/* 17 sticky */
+.sticky{position:fixed;inset-inline:0;bottom:0;z-index:60;background:rgba(250,245,242,.97);
+  backdrop-filter:blur(8px);border-top:1px solid var(--beige-dk);
+  padding:11px 16px calc(11px + env(safe-area-inset-bottom));
+  display:flex;align-items:center;gap:12px}
+.sticky .p{font-weight:700;color:var(--brown-dk);white-space:nowrap;font-family:'El Messiri',serif;font-size:19px}
+.sticky .cta{flex:1;padding:13px;font-size:16px;margin:0}
+.pricebox{margin:6px 0 14px}
+.amount{display:block;font-family:'El Messiri',serif;font-size:44px;color:var(--brown-dk);line-height:1.1}
+.pricenote{display:block;font-size:13.5px;color:var(--ink-soft);margin-top:4px}
+.printed{margin-top:26px;padding-top:22px;border-top:1px dashed var(--beige-dk)}
+.printed p{font-size:15.5px;color:var(--ink-soft);margin-bottom:12px}
+.wa{display:inline-flex;align-items:center;gap:9px;background:transparent;color:var(--brown-dk);
+  border:1.5px solid var(--brown-2);border-radius:var(--r);padding:12px 22px;text-decoration:none;
+  font-weight:700;font-size:16px;transition:background .15s}
+.wa:hover,.wa:focus-visible{background:var(--beige)}
+.wa:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.wa svg{width:20px;height:20px;flex:none}
+footer{background:var(--beige);padding:30px 20px;text-align:center;font-size:13.5px;color:var(--ink-soft)}
+footer a{color:var(--brown-dk)}
+/* 16 consent */
+#consent{position:fixed;inset-inline:12px;bottom:92px;z-index:70;background:var(--white);
+  border:1px solid var(--beige-dk);border-radius:var(--r);padding:16px;box-shadow:0 10px 30px rgba(0,0,0,.14);
+  max-width:520px;margin:0 auto;display:none}
+#consent.show{display:block}
+#consent p{font-size:14px;color:var(--ink-soft);margin-bottom:12px}
+.cbtns{display:flex;gap:9px}
+.cbtns button{flex:1;padding:10px;border-radius:10px;border:1px solid var(--beige-dk);
+  font-family:inherit;font-size:14.5px;font-weight:700;cursor:pointer}
+#cAccept{background:var(--brown);color:#fff;border-color:var(--brown)}
+#cReject{background:var(--cream);color:var(--brown-dk)}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<!-- 1 + 2 : HERO, VALUE PROP, VIDEO -->
+<section class="hero" id="top">
+  <div class="wrap">
+    <span class="eyebrow">دليل عملي للمبتدئات · نسخة عربية</span>
+    <h1>كوني صانعة محتوى<br>من أول الفكرة حتى أول عميل</h1>
+    <p class="sub">دليل من ١٢٠ صفحة يشرح مجال الـ UGC خطوة بخطوة، ويأخذك لتصوير نماذجك وبناء ملف أعمال واضح — بالموبايل فقط.</p>
+    <div class="vid">
+      <video controls preload="metadata" playsinline poster="assets/hero-16x9-poster.jpg">
+        <source src="assets/hero-16x9.mp4" type="video/mp4">
+      </video>
+    </div>
+    <div class="badges">
+      <span class="badge">موبايل فقط</span><span class="badge">سكربتات جاهزة</span>
+      <span class="badge">قوالب رسائل</span><span class="badge">خطة ٣٠ يوم</span>
+      <span class="badge">كل فصل يتبعه تمرين</span>
+      <span class="badge">١٢٠ صفحة PDF</span>
+    </div>
+    <div style="max-width:420px;margin:22px auto 0">
+      <a class="cta" data-jump href="#buy">حمّلي الكتاب</a>
+      <p class="cta-note">ملف PDF بالعربية · ١٢٠ صفحة</p>
+    </div>
+  </div>
+</section>
+
+<!-- 3 : COVER -->
+<section class="alt">
+  <div class="wrap cover"><img src="assets/book-cover.png" alt="غلاف كتاب كوني صانعة محتوى"></div>
+</section>
+
+<!-- 5 : WHO IT IS FOR -->
+<section>
+  <div class="wrap">
+    <span class="eyebrow">لمن هذا الكتاب</span>
+    <h2>إذا كنتِ تبدئين من الصفر، فهذا الكتاب مكتوب لكِ</h2>
+    <p class="lede">لا تحتاجين جمهورًا، ولا خبرة سابقة، ولا معدات غالية. تحتاجين هاتفًا ووقتًا للتطبيق.</p>
+    <div class="card">
+      <ul class="ticks">
+        <li>إذا سمعتِ عن الـ UGC ولا تعرفين من أين تبدئين بالضبط</li>
+        <li>إذا كان لديكِ هاتف وتريدين أن تتعلّمي التصوير به باحتراف</li>
+        <li>إذا أردتِ ملف أعمال تعرضينه على البراندات ولا يوجد لديكِ عمل سابق</li>
+        <li>إذا كنتِ تفضّلين العمل من المنزل بوقت مرن</li>
+        <li>إذا كنتِ مترددة في الظهور أمام الكاميرا — هناك فصل كامل عن بدائل الظهور</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- 6 : THREE USE CASES -->
+<section class="alt">
+  <div class="wrap">
+    <span class="eyebrow">ثلاث حالات</span>
+    <h2>مهما كان وقتكِ المتاح، هناك طريقة تبدئين بها</h2>
+    <div class="grid g3" style="margin-top:22px">
+      <div class="card"><span class="num">١</span>
+        <h3 style="font-size:19px">مقيمة في الإمارات وتبحثين عن مهارة جديدة</h3>
+        <p style="font-size:15.5px;color:var(--ink-soft);margin-top:8px">تبدئين بمهارة عملية واضحة، وتبنين بها ملف أعمال تعرضينه على براندات محلية.</p></div>
+      <div class="card"><span class="num">٢</span>
+        <h3 style="font-size:19px">وقتكِ مزدحم وتبحثين عن مرونة</h3>
+        <p style="font-size:15.5px;color:var(--ink-soft);margin-top:8px">الفصول قصيرة والتمارين تُطبَّق من المنزل، فيمكنكِ أن تطبّقي فصلًا واحدًا في اليوم على راحتكِ.</p></div>
+      <div class="card"><span class="num">٣</span>
+        <h3 style="font-size:19px">تدرسين وتريدين مهارة تنفعكِ عمليًا</h3>
+        <p style="font-size:15.5px;color:var(--ink-soft);margin-top:8px">مهارة قابلة للتطبيق دون رأس مال، ونتيجتها ملف أعمال حقيقي لا شهادة فقط.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 7 : WHAT YOU WILL LEARN -->
+<section>
+  <div class="wrap">
+    <span class="eyebrow">ماذا ستتعلمين</span>
+    <h2>ما ستخرجين به من الكتاب</h2>
+    <div class="grid g2" style="margin-top:20px">
+      <div class="card"><ul class="ticks">
+        <li>ما هو الـ UGC، ولماذا تبحث عنه البراندات</li>
+        <li>الفرق بين أنواع صنّاع المحتوى</li>
+        <li>البدء من المنزل بهاتف فقط</li>
+        <li>تصوير أول فيديوهات تجريبية بمنتجات منزلكِ</li>
+        <li>بناء Portfolio بسيط وواضح</li>
+      </ul></div>
+      <div class="card"><ul class="ticks">
+        <li>كتابة الأفكار والسكربتات والـHooks</li>
+        <li>استخدام قوالب سكربت جاهزة للتعديل</li>
+        <li>الوصول إلى البراندات المناسبة لكِ</li>
+        <li>إرسال رسائل تواصل بقوالب جاهزة</li>
+        <li>أساسيات التسعير والتفاوض وحقوق الاستخدام</li>
+      </ul></div>
+    </div>
+  </div>
+</section>
+
+<!-- 8 : CONTENTS -->
+<section class="alt">
+  <div class="wrap">
+    <span class="eyebrow">محتويات الكتاب</span>
+    <h2>٨ أقسام عملية، كل فصل وراه تمرين</h2>
+    <div class="grid g2" style="margin-top:20px">
+      <div class="card"><h3 style="font-size:18px">الأساس والأدوات</h3>
+        <p style="font-size:15.5px;color:var(--ink-soft);margin-top:8px">ما هو الـUGC · ثلاثة مسارات · البداية بدون جمهور · بدائل الظهور أمام الكاميرا · إعدادات الموبايل والإضاءة والخلفية · التطبيقات وCapCut للمبتدئات</p></div>
+      <div class="card"><h3 style="font-size:18px">أنواع الفيديو والسكربت</h3>
+        <p style="font-size:15.5px;color:var(--ink-soft);margin-top:8px">٨ أنواع: Unboxing · Product Demo · Problem Solution · Testimonial · Before After · Voice Over · Lifestyle · TikTok Style Ad — مع مكتبة زوايا وHooks وShot List وقوالب سكربت ١٥ و٣٠ ثانية</p></div>
+      <div class="card"><h3 style="font-size:18px">بناء الـPortfolio</h3>
+        <p style="font-size:15.5px;color:var(--ink-soft);margin-top:8px">Portfolio بدون عملاء · اختيار المنتجات · <strong>أول ١٠ فيديوهات من المنزل</strong> محدّدة بالاسم: منتج عناية، كوب، أداة منزلية، دفتر، منتج مطبخي، حقيبة، تطبيق مجاني، شمعة، وجبة، روتين يومي</p></div>
+      <div class="card"><h3 style="font-size:18px">البراندات والتسعير</h3>
+        <p style="font-size:15.5px;color:var(--ink-soft);margin-top:8px">أين تجدين البراندات · علامات البراند المناسب · قالبا Pitch ورسالة متابعة · أساسيات التسعير وباقات استرشادية · التفاوض بهدوء · Usage Rights · العقد · Red Flags</p></div>
+      <div class="card"><h3 style="font-size:18px">سير العمل مع العميل</h3>
+        <p style="font-size:15.5px;color:var(--ink-soft);margin-top:8px">ما هو الـBrief · أسئلة قبل الموافقة · تجهيز اللوكيشن · B-Roll · المونتاج · إرسال النسخة الأولى · التعديلات · التسليم النهائي · مراجعة الجودة</p></div>
+      <div class="card"><h3 style="font-size:18px">الاستمرار</h3>
+        <p style="font-size:15.5px;color:var(--ink-soft);margin-top:8px">التعامل مع الرفض · أخطاء شائعة في البداية · خطة أول ٣٠ يوم · Checklist قبل أول عميل</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 9 : 30-DAY PLAN -->
+<section>
+  <div class="wrap">
+    <span class="eyebrow">خطة أول ٣٠ يوم</span>
+    <h2>أربع أسابيع، كل أسبوع له صفحة خاصة في الكتاب</h2>
+    <p class="lede">الخطة في آخر الكتاب بعد إنهاء التمارين، ومعها Checklist قبل أول عميل.</p>
+    <div class="grid g2">
+      <div class="card"><span class="num">١</span><h3 style="font-size:18px">الأسبوع الأول</h3></div>
+      <div class="card"><span class="num">٢</span><h3 style="font-size:18px">الأسبوع الثاني</h3></div>
+      <div class="card"><span class="num">٣</span><h3 style="font-size:18px">الأسبوع الثالث</h3></div>
+      <div class="card"><span class="num">٤</span><h3 style="font-size:18px">الأسبوع الرابع</h3></div>
+    </div>
+    <div class="note" style="margin-top:20px">
+      قاعدة مهمة من داخل الكتاب: «الحرية المالية لا تأتي على طبق من ذهب، بل هي خطوات مدروسة بعناية — تعلّم، تطبيق، تنمية مهارات، استمرار وتطوير».
+    </div>
+  </div>
+</section>
+
+<!-- 10 + 11 : ABOUT + TRUST -->
+<section class="alt">
+  <div class="wrap">
+    <span class="eyebrow">عن الكاتبة</span>
+    <h2>خديجة محسن</h2>
+    <div class="card">
+      <p>مصرية مقيمة في دولة الإمارات، منشئة محتوى UGC. عملها أن تحوّل المنتج أو الخدمة إلى محتوى صادق وقريب، بحيث يشعر العميل أنه يرى تجربة حقيقية لا إعلانًا مبالغًا فيه.</p>
+      <p style="margin-top:12px">تعاونت مع أكثر من ٤٠٠ براند، وتخطّت مشاهدات فيديوهاتها ٤ ملايين مشاهدة أورجانيك دون إعلانات، وأكثر من ٨٠٪ من تعاوناتها متكررة مع البراندات نفسها.</p>
+      <p style="margin-top:12px;color:var(--ink-soft);font-size:15.5px">كتبت هذا الدليل ليكون بداية عملية لا محاضرة طويلة — خطوات واضحة يمكنكِ تطبيقها من المنزل وبهاتفكِ فقط.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 13 : OBJECTIONS -->
+<section>
+  <div class="wrap">
+    <span class="eyebrow">لو مترددة</span>
+    <h2>الاعتراضات الشائعة، بصراحة</h2>
+    <div style="margin-top:18px">
+      <details><summary>لا أريد الظهور بوجهي</summary><p>هناك فصل كامل عن بدائل الظهور أمام الكاميرا، وكثير من أنواع الفيديو في الكتاب تعتمد على اليدين والمنتج والصوت فقط.</p></details>
+      <details><summary>لا يوجد لديكِ معدات ولا كاميرا</summary><p>الكتاب مبني بالكامل على الهاتف. هناك فصول لإعدادات الهاتف والإضاءة والخلفية، والمعدات الإضافية مذكورة كخيار اقتصادي.</p></details>
+      <details><summary>لا يوجد لديكِ جمهور ولا متابعون</summary><p>هناك فصل بعنوان «البداية بدون جمهور». الـPortfolio هو ما تتقدّمين به إلى البراندات، لا عدد المتابعين.</p></details>
+      <details><summary>لا يوجد لديكِ عملاء، فكيف تبنين Portfolio؟</summary><p>هناك قسم كامل بعنوان «Portfolio بدون عملاء»، ومعه قائمة بأول ١٠ فيديوهات تصوّرينها من المنزل بمنتجات موجودة لديكِ.</p></details>
+      <details><summary>لا تعرفين كيف تحدّدين سعركِ</summary><p>في فصول لأساسيات التسعير وباقات استرشادية والتفاوض بهدوء وحقوق الاستخدام والعقد وRed Flags.</p></details>
+      <details><summary>الوقت ضيق</summary><p>الكتاب مقسّم إلى فصول قصيرة، والطريقة المقترحة داخله فصل واحد في اليوم، وكل فصل يتبعه تمرين.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- 14 : FAQ -->
+<section>
+  <div class="wrap">
+    <span class="eyebrow">أسئلة متكررة</span>
+    <h2>أسئلة شائعة</h2>
+    <div style="margin-top:18px">
+      <details><summary>الكتاب بأي لغة؟</summary><p>عربي بالكامل، ومكتوب بأسلوب مبسّط للمبتدئات.</p></details>
+      <details><summary>كيف أستلمه؟</summary><p>ملف PDF يوصلك بعد إتمام الدفع.</p></details>
+      <details><summary>هل يمكن قراءته على الهاتف؟</summary><p>نعم، الكتاب مصمّم أساسًا للقراءة على الهاتف.</p></details>
+      <details><summary>هل أحتاج معرفة بالمونتاج قبل البدء؟</summary><p>لا. هناك فصل عن CapCut للمبتدئات وفصل عن التطبيقات التي ستساعدكِ.</p></details>
+      <details><summary>هل الكتاب كورس أو فيه جلسات مباشرة؟</summary><p>لا، هو كتاب إلكتروني PDF. المحتوى كله مكتوب داخل الملف.</p></details>
+      <details><summary>هل يضمن الكتاب دخلًا أو عملاء؟</summary><p>لا. الكتاب دليل تعليمي عملي يشرح المهارة وخطوات التطبيق. النتيجة تعتمد على تطبيقكِ واستمراركِ، والكتاب نفسه يذكر ذلك بوضوح.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- 12 + 15 : SINGLE PURCHASE SECTION, BOTTOM OF PAGE -->
+<section class="alt" id="buy">
+  <div class="wrap">
+    <div class="price-box">
+      <span class="eyebrow">ابدئي بما لديك</span>
+      <h2 style="margin-bottom:12px">كوني صانعة محتوى</h2>
+      <p style="color:var(--ink-soft);max-width:460px;margin:0 auto 18px">
+        هاتف، وبعض المنتجات في منزلكِ، ووقت للتطبيق. هذا كل ما يطلبه الكتاب منكِ.
+      </p>
+      <div class="pricebox" id="priceBox" hidden>
+        <span class="amount" id="priceAmount"></span>
+        <span class="pricenote" id="priceNote"></span>
+      </div>
+      <div class="pay"><span>Visa</span><span>Mastercard</span><span>Apple&nbsp;Pay</span><span>Google&nbsp;Pay</span></div>
+      <a class="cta" data-buy="final" href="#">اشتري الكتاب</a>
+      <p class="cta-note">١٢٠ صفحة · PDF بالعربية</p>
+
+      <div class="printed">
+        <p>لطلب الكتاب مطبوعًا، راسلينا على واتساب</p>
+        <a class="wa" data-wa href="https://wa.me/971552464236?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%20%D8%AE%D8%AF%D9%8A%D8%AC%D8%A9%D8%8C%20%D8%AD%D8%A7%D8%A8%D8%A9%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D8%B7%D9%84%D8%A8%20%D8%A7%D9%84%D9%86%D8%B3%D8%AE%D8%A9%20%D8%A7%D9%84%D9%85%D8%B7%D8%A8%D9%88%D8%B9%D8%A9%20%D9%85%D9%86%20%D9%83%D8%AA%D8%A7%D8%A8%20%D9%83%D9%88%D9%86%D9%8A%20%D8%B5%D8%A7%D9%86%D8%B9%D8%A9%20%D9%85%D8%AD%D8%AA%D9%88%D9%89." target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2A9.9 9.9 0 0 0 2.1 11.9c0 1.75.46 3.46 1.34 4.97L2 22l5.27-1.38a9.9 9.9 0 0 0 4.77 1.22h.01a9.9 9.9 0 0 0 9.9-9.9A9.9 9.9 0 0 0 12.04 2Zm0 18.13h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.05-.2-.31a8.22 8.22 0 1 1 15.23-4.36 8.23 8.23 0 0 1-8.24 8.23Zm4.52-6.16c-.25-.12-1.46-.72-1.69-.8-.23-.09-.39-.13-.56.12-.16.25-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.12-1.04-.38-1.98-1.22-.73-.65-1.23-1.46-1.37-1.71-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.13-.15.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.86.85-.86 2.07s.89 2.4 1.01 2.56c.12.17 1.74 2.66 4.22 3.73.59.25 1.05.4 1.41.52.59.19 1.13.16 1.56.1.47-.07 1.46-.6 1.67-1.18.2-.58.2-1.07.14-1.18-.06-.1-.22-.16-.47-.28Z"/></svg>
+          واتساب · ‎+971 55 246 4236
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© خديجة محسن — جميع الحقوق محفوظة</p>
+  <p style="margin-top:8px"><a href="#" id="privacyLink">سياسة الخصوصية والكوكيز</a> · <a href="#" id="resetConsent">إعادة ضبط موافقة الكوكيز</a></p>
+</footer>
+
+<!-- 17 : STICKY MOBILE CTA -->
+<div class="sticky">
+  <a class="cta" data-jump href="#buy">حمّلي الكتاب</a>
+</div>
+
+<!-- 16 : CONSENT -->
+<div id="consent" role="dialog" aria-live="polite" aria-label="موافقة الكوكيز">
+  <p>نستخدم أدوات قياس لفهم أداء الصفحة. لا يوجد أي تتبّع قبل موافقتكِ.</p>
+  <div class="cbtns"><button id="cAccept">أوافق</button><button id="cReject">أرفض</button></div>
+</div>
+
+<script>
+/* ---- Purchase destination (verified live page) ---- */
+var BUY = "https://khadija11.nzmly.com/l/YxAEJyFhkh";
+function buyUrl(slot){
+  var p = new URLSearchParams(location.search);
+  var u = new URL(BUY);
+  u.searchParams.set("utm_source",   p.get("utm_source")   || "direct");
+  u.searchParams.set("utm_medium",   p.get("utm_medium")   || "landing");
+  u.searchParams.set("utm_campaign", p.get("utm_campaign") || "khadija_ugc_book");
+  if (p.get("utm_content")) u.searchParams.set("utm_content", p.get("utm_content"));
+  u.searchParams.set("utm_term", slot);
+  return u.toString();
+}
+document.querySelectorAll('[data-jump]').forEach(function(a){
+  a.addEventListener('click', function(e){
+    e.preventDefault();
+    document.getElementById('buy').scrollIntoView({behavior:'smooth', block:'start'});
+    track('LandingJumpToBuy', {});
+  });
+});
+var waBtn = document.querySelector('[data-wa]');
+if (waBtn) waBtn.addEventListener('click', function(){
+  /* Printed-book enquiry only. This is NOT a purchase and must never be
+     mapped to Purchase, AddToCart or InitiateCheckout. */
+  track('PrintedBookWhatsAppClick', {method:'whatsapp', item:'printed_book'});
+});
+var finalBtn = document.querySelector('[data-buy]');
+finalBtn.href = buyUrl('final');
+finalBtn.addEventListener('click', function(){ track('LandingCTAClick', {slot:'final'}); });
+
+/* ---- Price ---------------------------------------------------------------
+   This page serves a UAE-only campaign, so it states the UAE price outright.
+   No geo guess: browser time zone is not a country. The figure is read from
+   the seller's own Nzmly settings (2026-12-20), NOT converted from USD, and
+   the final amount is confirmed by Nzmly at checkout for the buyer's market. */
+var PRICE = {txt:"\u0661\u0662\u0669\u066b\u0669\u0669 \u062f\u0631\u0647\u0645", value:129.99, cur:"AED"};
+(function(){
+  var box = document.getElementById('priceBox');
+  if (!box) return;
+  document.getElementById('priceAmount').textContent = PRICE.txt;
+  document.getElementById('priceNote').textContent =
+    '\u062f\u0641\u0639\u0629 \u0648\u0627\u062d\u062f\u0629 \u00b7 '
+  + '\u064a\u064f\u062d\u062f\u0651\u064e\u062f \u0627\u0644\u0633\u0639\u0631 '
+  + '\u0627\u0644\u0646\u0647\u0627\u0626\u064a \u0639\u0646\u062f '
+  + '\u0625\u062a\u0645\u0627\u0645 \u0627\u0644\u0637\u0644\u0628';
+  box.hidden = false;
+})();
+
+/* ---- Consent-gated measurement -----------------------------------------
+   No tag fires before consent. PIXEL_ID is Khadija's existing dataset
+   2077581662976233 ("Khadija - Faceless Creator System"), reused, not new.
+   GA4/GTM/Clarity are config slots only: nothing injects them, so the
+   placeholders are inert and load no script until real IDs are set.
+   Do NOT fire Purchase here — purchase happens on Nzmly, after payment,
+   and Nzmly already sends it via Pixel + Conversions API.                   */
+var CFG = { PIXEL_ID:"2077581662976233", GA4_ID:"__GA4_ID__", GTM_ID:"__GTM_ID__", CLARITY_ID:"__CLARITY_ID__" };
+var queued = [];
+function track(ev, params){
+  if (localStorage.getItem('consent') !== 'yes'){ queued.push([ev,params]); return; }
+  if (window.fbq) fbq('trackCustom', ev, params||{});
+  if (window.gtag) gtag('event', ev, params||{});
+}
+function loadTags(){
+  if (CFG.PIXEL_ID.indexOf('__') === 0) return;   // unset slot — load nothing
+  !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+  n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}
+  (window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', CFG.PIXEL_ID); fbq('track','PageView');
+  // UAE-only campaign: value/currency come from the seller's configured AED price.
+  fbq('track','ViewContent', {content_name:'كوني صانعة محتوى', content_type:'product',
+    content_ids:['18325'], value:PRICE.value, currency:PRICE.cur});
+  queued.forEach(function(q){ track(q[0], q[1]); }); queued = [];
+}
+function setConsent(v){
+  localStorage.setItem('consent', v);
+  document.getElementById('consent').classList.remove('show');
+  if (v === 'yes') loadTags();
+}
+(function(){
+  var c = localStorage.getItem('consent');
+  if (!c) document.getElementById('consent').classList.add('show');
+  else if (c === 'yes') loadTags();
+})();
+document.getElementById('cAccept').onclick = function(){ setConsent('yes'); };
+document.getElementById('cReject').onclick = function(){ setConsent('no'); };
+document.getElementById('resetConsent').onclick = function(e){
+  e.preventDefault(); localStorage.removeItem('consent');
+  document.getElementById('consent').classList.add('show');
+};
+</script>
+</body>
+</html>
