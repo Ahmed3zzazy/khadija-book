@@ -103,16 +103,16 @@ details p{margin-top:11px;color:var(--ink-soft);font-size:15.5px}
 footer{background:var(--beige);padding:30px 20px;text-align:center;font-size:13.5px;color:var(--ink-soft)}
 footer a{color:var(--brown-dk)}
 /* 16 consent */
-#consent{position:fixed;inset-inline:12px;bottom:92px;z-index:70;background:var(--white);
-  border:1px solid var(--beige-dk);border-radius:var(--r);padding:16px;box-shadow:0 10px 30px rgba(0,0,0,.14);
-  max-width:520px;margin:0 auto;display:none}
-#consent.show{display:block}
-#consent p{font-size:14px;color:var(--ink-soft);margin-bottom:12px}
-.cbtns{display:flex;gap:9px}
-.cbtns button{flex:1;padding:10px;border-radius:10px;border:1px solid var(--beige-dk);
-  font-family:inherit;font-size:14.5px;font-weight:700;cursor:pointer}
+#consent{position:fixed;inset-inline:10px;bottom:84px;z-index:70;background:var(--white);
+  border:1px solid var(--beige-dk);border-radius:12px;padding:9px 12px;box-shadow:0 4px 14px rgba(0,0,0,.10);
+  max-width:560px;margin:0 auto;display:none;align-items:center;gap:10px;flex-wrap:wrap}
+#consent.show{display:flex}
+#consent p{font-size:12.5px;line-height:1.5;color:var(--ink-soft);margin:0;flex:1 1 220px}
+.cbtns{display:flex;gap:8px;flex:0 0 auto}
+.cbtns button{padding:7px 12px;border-radius:9px;border:1px solid var(--beige-dk);
+  font-family:inherit;font-size:13px;font-weight:700;cursor:pointer;white-space:nowrap}
 #cAccept{background:var(--brown);color:#fff;border-color:var(--brown)}
-#cReject{background:var(--cream);color:var(--brown-dk)}
+#cReject{background:transparent;color:var(--ink-soft);border-color:transparent;text-decoration:underline}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -329,8 +329,8 @@ footer a{color:var(--brown-dk)}
 
 <!-- 16 : CONSENT -->
 <div id="consent" role="dialog" aria-live="polite" aria-label="موافقة الكوكيز">
-  <p>نستخدم أدوات قياس لفهم أداء الصفحة. لا يوجد أي تتبّع قبل موافقتكِ.</p>
-  <div class="cbtns"><button id="cAccept">أوافق</button><button id="cReject">أرفض</button></div>
+  <p>نستخدم أدوات قياس لفهم أداء الصفحة وتحسين الإعلانات. تقدري توقفي التتبّع في أي وقت.</p>
+  <div class="cbtns"><button id="cAccept">تمام</button><button id="cReject">إيقاف التتبّع</button></div>
 </div>
 
 <script>
@@ -367,8 +367,10 @@ finalBtn.addEventListener('click', function(){ track('LandingCTAClick', {slot:'f
    checkout, in their own market's currency.                                */
 var PRICE = {value:null, cur:null};
 
-/* ---- Consent-gated measurement -----------------------------------------
-   No tag fires before consent. PIXEL_ID is Khadija's existing dataset
+/* ---- Measurement (opt-out) ---------------------------------------------
+   Campaign targets the UAE only, so tags load on arrival and the notice bar
+   offers an opt-out instead of blocking. Opting out stops further events.
+   PIXEL_ID is Khadija's existing dataset
    2077581662976233 ("Khadija - Faceless Creator System"), reused, not new.
    GA4/GTM/Clarity are config slots only: nothing injects them, so the
    placeholders are inert and load no script until real IDs are set.
@@ -377,11 +379,12 @@ var PRICE = {value:null, cur:null};
 var CFG = { PIXEL_ID:"2077581662976233", GA4_ID:"__GA4_ID__", GTM_ID:"__GTM_ID__", CLARITY_ID:"__CLARITY_ID__" };
 var queued = [];
 function track(ev, params){
-  if (localStorage.getItem('consent') !== 'yes'){ queued.push([ev,params]); return; }
+  if (localStorage.getItem('consent') === 'no') return;
   if (window.fbq) fbq('trackCustom', ev, params||{});
   if (window.gtag) gtag('event', ev, params||{});
 }
 function loadTags(){
+  if (window.__tagsLoaded) return; window.__tagsLoaded = true;
   if (CFG.PIXEL_ID.indexOf('__') === 0) return;   // unset slot — load nothing
   !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
   n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
@@ -401,8 +404,8 @@ function setConsent(v){
 }
 (function(){
   var c = localStorage.getItem('consent');
+  if (c !== 'no') loadTags();          // measure on arrival
   if (!c) document.getElementById('consent').classList.add('show');
-  else if (c === 'yes') loadTags();
 })();
 document.getElementById('cAccept').onclick = function(){ setConsent('yes'); };
 document.getElementById('cReject').onclick = function(){ setConsent('no'); };
